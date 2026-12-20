@@ -1,4 +1,4 @@
-"""One refrigerator complaint at 2 AM, first draft after Astra review.
+"""One refrigerator complaint at 2 AM, revised after Astra review.
 
 Astra's birthday cake line gave the fridge a specific grievance, so the entry kept the cake and the accomplice refusal.
 """
