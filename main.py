@@ -9,8 +9,9 @@ LINE = "Every 2 AM you check if the birthday cake has become breakfast. I'm a re
 
 
 def main() -> None:
+    # Guard: collapse stray whitespace so the complaint stays one line.
     line = " ".join(LINE.strip().split())
-    assert "\n" not in line and 1 <= len(line) <= 139, len(line)
+    assert "\n" not in line and 1 <= len(line) <= 139, f"line length {len(line)}"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(line + "\n")
